@@ -2,12 +2,11 @@
 Davygod
 # Verkefni 3 (20%)
 * [3.1 Arduino hulstur (Tinkercad)](https://www.tinkercad.com/things/5kLJ5toJj1g-super-krunk-jaagub/edit)
-* [Mynd1](Verkefni_3/20191115_110305.jpg)
-* [Mynd2](Verkefni_3/20191115_110326.jpg)
-* [3.2 Geymslukassi (Inkscape)]
-(https://github.com/Davygod/Verk1/blob/master/drawing.svg)
-* [Mynd1](Verkefni_3/20191115_112033.jpg)
-* [Mynd2](Verkefni_3/20191115_112039.jpg)
+* [Mynd1](https://github.com/Davygod/VERKSMIDJA-1/blob/master/20191115_112033.jpg)
+* [Mynd2](https://github.com/Davygod/VERKSMIDJA-1/blob/master/20191115_112039.jpg)
+* [3.2 Geymslukassi (Inkscape)](https://github.com/Davygod/Verk1/blob/master/drawing.svg)
+* [Mynd1](https://github.com/Davygod/VERKSMIDJA-1/blob/master/20191115_110305.jpg)
+* [Mynd2](https://github.com/Davygod/VERKSMIDJA-1/blob/master/20191115_112039.jpg)
 # Verkefni 4 (5%)
 * [Myndband] (https://photos.app.goo.gl/XcNrnsHSGganqoBB6)
 # Verkefni 5
