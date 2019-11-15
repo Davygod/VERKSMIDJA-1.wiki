@@ -8,7 +8,7 @@ Davygod
 * [Mynd1](https://github.com/Davygod/VERKSMIDJA-1/blob/master/20191115_110305.jpg)
 * [Mynd2](https://github.com/Davygod/VERKSMIDJA-1/blob/master/20191115_112039.jpg)
 # Verkefni 4 (5%)
-* [Myndband] (https://photos.app.goo.gl/XcNrnsHSGganqoBB6)
+* [Myndband](https://photos.app.goo.gl/XcNrnsHSGganqoBB6)
 # Verkefni 5
 * [5.1 Pushbutton (Digital Input)
      i. Hverju myndi það breyta ef við myndum tengja viðnám í 5V í staðinn fyrir jörð (GND)?
