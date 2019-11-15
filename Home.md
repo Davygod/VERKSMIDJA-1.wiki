@@ -6,7 +6,7 @@ Davygod
 * [Mynd2](https://github.com/Davygod/VERKSMIDJA-1/blob/master/20191115_112039.jpg)
 * [3.2 Geymslukassi (Inkscape)](https://github.com/Davygod/Verk1/blob/master/drawing.svg)
 * [Mynd1](https://github.com/Davygod/VERKSMIDJA-1/blob/master/20191115_110305.jpg)
-* [Mynd2](https://github.com/Davygod/VERKSMIDJA-1/blob/master/20191115_112039.jpg)
+* [Mynd2](https://github.com/Davygod/VERKSMIDJA-1/blob/master/20191115_110326.jpg)
 # Verkefni 4 (5%)
 * [Myndband](https://photos.app.goo.gl/XcNrnsHSGganqoBB6)
 # Verkefni 5
