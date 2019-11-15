@@ -14,9 +14,15 @@ Davygod
      i. Hverju myndi það breyta ef við myndum tengja viðnám í 5V í staðinn fyrir jörð (GND)?
      ii. Afhverju þarf pinni 2 að vera tengdur við jörð?
      iii. Breyttu kóðanum þannig að með að ýta á takkann þá ser slökkt á LED ljósi sem myndi annars lýsa stöðugt.]
+* [Svar i]
+* [Svar ii]
+* [Svar iii]
 * [5.2 Potentiometer (Analog Input)
      i. Arduino er með 10 bita analog to digital converter (ADC). Hvernig virkar ADC og hvaða gildi er verið að vinna með?
      ii. Hvað gerist ef við tengjum digital skynjara við analog pinna?]
+* [Svar i]
+* [Svar ii]
+* [Svar iii]
 * [5.3 Using the Serial Monitor]
 * [5.4 Photorestistor (Analog Input)]
 * [5.5 Ultrasonic Distance Sensor]
