@@ -26,9 +26,9 @@ Davygod
      i. Hvað þýðir 9600 baud í Serial.begin(9600) og hvað gerist ef þú breytir gildinu?]
 * [Svar i: 'Baud' stendur fyrir hraða í merkjasendingu, en þar sem þetta snýst um Arduino stendur það fyrir bita á sekúndu, þannig að 9600 baud í Serial.begin(9600) er 9600 bitar á sekúndu. Ef breytt verður magninu í Serial.begin breytist sama magnið af bitum á sekúndu.]
 * [5.4 Photorestistor (Analog Input) 
-     i. Útskýrðu færibreyturnar og gildin í map fallinu. Afhverju þarf úttakið í analogWrite að vera á bilinu 0-255?
+     i. Útskýrðu færibreyturnar og gildin í map fallinu. Afhverju þarf úttakið í analogWrite að vera á bilinu 0-255? analogWrite(9, map(sensorValue, 0, 1023, 0, 255));]
 * [Svar i: Til þess stjórna magninu af bilinu sem fer í pinnann.]
-analogWrite(9, map(sensorValue, 0, 1023, 0, 255));]
+
 * [5.5 Ultrasonic Distance Sensor Breyttu kóðanum þannig að hann vinnur eingöngu með sentimetra.
      i. Hvað gerir timeout í eftirfarandi falli? pulseIn(pin, value, timeout);]
 * [svar i]
