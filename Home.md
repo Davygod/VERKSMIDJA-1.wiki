@@ -20,14 +20,14 @@ Davygod
 * [5.2 Potentiometer (Analog Input)
      i. Arduino er með 10 bita analog to digital converter (ADC). Hvernig virkar ADC og hvaða gildi er verið að vinna með?
      ii. Hvað gerist ef við tengjum digital skynjara við analog pinna?]
-* [Svar i]
-* [Svar ii]
+* [Svar i: ADC virkar með því að hækka/lækka spennu í eftirfarandi pinna eftir hversu hátt/lágt er stillt]
+* [Svar ii: Við fáum tvö gildi annaðhvort 5V eða 0V]
 * [5.3 Using the Serial Monitor
      i. Hvað þýðir 9600 baud í Serial.begin(9600) og hvað gerist ef þú breytir gildinu?]
-* [Svar i]
+* [Svar i: 'Baud' stendur fyrir hraða í merkjasendingu, en þar sem þetta snýst um Arduino stendur það fyrir bita á sekúndu, þannig að 9600 baud í Serial.begin(9600) er 9600 bitar á sekúndu. Ef breytt verður magninu í Serial.begin breytist sama magnið af bitum á sekúndu.]
 * [5.4 Photorestistor (Analog Input) 
      i. Útskýrðu færibreyturnar og gildin í map fallinu. Afhverju þarf úttakið í analogWrite að vera á bilinu 0-255?
-* [Svar i]
+* [Svar i: Til þess stjórna magninu af bilinu sem fer í pinnann.]
 analogWrite(9, map(sensorValue, 0, 1023, 0, 255));]
 * [5.5 Ultrasonic Distance Sensor Breyttu kóðanum þannig að hann vinnur eingöngu með sentimetra.
      i. Hvað gerir timeout í eftirfarandi falli? pulseIn(pin, value, timeout);]
