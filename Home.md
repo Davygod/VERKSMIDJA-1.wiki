@@ -13,10 +13,10 @@ Davygod
 * [5.1 Pushbutton (Digital Input)
      i. Hverju myndi það breyta ef við myndum tengja viðnám í 5V í staðinn fyrir jörð (GND)?
      ii. Afhverju þarf pinni 2 að vera tengdur við jörð?
-     iii. Breyttu kóðanum þannig að með að ýta á takkann þá ser slökkt á LED ljósi sem myndi annars lýsa stöðugt.]
-* [Svar i]
-* [Svar ii]
-* [Svar iii]
+     iii. Breyttu kóðanum þannig að með að ýta á takkann þá er slökkt á LED ljósi sem myndi annars lýsa stöðugt.]
+* [Svar i: Það logar stanslaust á perunni út af því að kóðinn er stilltur á HIGH]
+* [Svar ii: Til þess að hann fái LOW]
+* [Svar iii: ]
 * [5.2 Potentiometer (Analog Input)
      i. Arduino er með 10 bita analog to digital converter (ADC). Hvernig virkar ADC og hvaða gildi er verið að vinna með?
      ii. Hvað gerist ef við tengjum digital skynjara við analog pinna?]
