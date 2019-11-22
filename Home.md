@@ -34,11 +34,13 @@ analogWrite(9, map(sensorValue, 0, 1023, 0, 255));]
 * [5.5 Ultrasonic Distance Sensor Breyttu kóðanum þannig að hann vinnur eingöngu með sentimetra.
      i. Hvað gerir timeout í eftirfarandi falli? pulseIn(pin, value, timeout);](https://www.tinkercad.com/things/5USy33ZuozJ-ultrasonic-distance-sensor/editel?collectionid=OMOZACHJ9IR8LRE&lessonid=EAYGNT8JL6UYXE2&projectid=OMOZACHJ9IR8LRE#/lesson-viewer)
 * [svar 5.5 i: 'Timeout' er valskipun sem keyrir púlsinn eftir innsettri míkrósekúndu og sjálfgefna skipunin fyrir hana er ein míkrósekúnda.]
+* [Heimild 5.5](https://www.google.com/search?q=what+is+duty+cycle+and+how+is+it+linked+to+frequency&oq=what+is+duty+cycle+and+how+is+it+linked+to+frequency&aqs=chrome..69i57j33.15733j0j7&sourceid=chrome&ie=UTF-8)
 * [5.6 Project 5: Mood Cue (server motor) 
      i. Hvers vegna þarf að nota rafþéttir (e. capacitor) og hvað ber að varast við notkun þeirra?
      ii. Afhverju snýst servo motor venjulega aðeins í hálfhring (180 gráður) en ekki í heilan hring (360 gráður)?]
 * [Svar 5.6 i: Rafþéttir virka sem höggdeyfir fyrir straum og þeir geta verið hættulegir ef þeir geyma annaðhvort háspennu eða mikið magn af orku sem hægt er að losa á mjög stuttum tíma.]
 * [Svar 5.6 ii: Vegna þess að kerfið sem hann er að vinna með snýst aðallega um að breyta snúningshreyfingu í línulega hreyfingu minna en 180 gráður til þess að kortleggja staðsetningu púlsbreiddar.]
+* [Heimild 5.6](https://electronics.stackexchange.com/questions/175431/using-a-capacitor-to-properly-power-a-servo)
 * [5.7 Project 6: Light Theremin (hátalari og ljósviðnám)
      i. Hvað er verkhlutfall (e. duty cycle) og hvernig tengist það tíðni (e. frequency)?
      ii. Tíðni (e. frequnzy) er mæld í Hertz (Hz). Útskýrðu hvernig það er gert.]
