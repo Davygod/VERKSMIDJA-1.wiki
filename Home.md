@@ -33,7 +33,7 @@ analogWrite(9, map(sensorValue, 0, 1023, 0, 255));]
 
 * [5.5 Ultrasonic Distance Sensor Breyttu kóðanum þannig að hann vinnur eingöngu með sentimetra.
      i. Hvað gerir timeout í eftirfarandi falli? pulseIn(pin, value, timeout);](https://www.tinkercad.com/things/5USy33ZuozJ-ultrasonic-distance-sensor/editel?collectionid=OMOZACHJ9IR8LRE&lessonid=EAYGNT8JL6UYXE2&projectid=OMOZACHJ9IR8LRE#/lesson-viewer)
-* [svar 5.5 i: 'Timeout' er valskipun sem keyrir púlsinn eftir innsettri míkrósekúndu og sjálfgefna skipunin fyrir hana er ein míkrósekúnd.]
+* [svar 5.5 i: 'Timeout' er valskipun sem keyrir púlsinn eftir innsettri míkrósekúndu og sjálfgefna skipunin fyrir hana er ein míkrósekúnda.]
 * [5.6 Project 5: Mood Cue (server motor) 
      i. Hvers vegna þarf að nota rafþéttir (e. capacitor) og hvað ber að varast við notkun þeirra?
      ii. Afhverju snýst servo motor venjulega aðeins í hálfhring (180 gráður) en ekki í heilan hring (360 gráður)?]
