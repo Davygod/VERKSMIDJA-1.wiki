@@ -14,33 +14,33 @@ Davygod
      i. Hverju myndi það breyta ef við myndum tengja viðnám í 5V í staðinn fyrir jörð (GND)?
      ii. Afhverju þarf pinni 2 að vera tengdur við jörð?
      iii. Breyttu kóðanum þannig að með að ýta á takkann þá er slökkt á LED ljósi sem myndi annars lýsa stöðugt.]
-* [Svar i: Það mun loga stanslaust á perunni þar sem kóðinn er stilltur á HIGH]
-* [Svar ii: Til þess að hann fái örugglega LOW]
-* [Svar iii: Smellið til að sjá](https://www.tinkercad.com/things/j6MHwt9RYlf-pushbutton-digital-input/editel?collectionid=OMOZACHJ9IR8LRE&lessonid=EJ04BAKJFSIZYJU&projectid=OMOZACHJ9IR8LRE#/lesson-viewer)
+* [Svar 5.1 i: Það mun loga stanslaust á perunni þar sem kóðinn er stilltur á HIGH]
+* [Svar 5.1 ii: Til þess að hann fái örugglega LOW]
+* [Svar 5.1 iii: Smellið til að sjá](https://www.tinkercad.com/things/j6MHwt9RYlf-pushbutton-digital-input/editel?collectionid=OMOZACHJ9IR8LRE&lessonid=EJ04BAKJFSIZYJU&projectid=OMOZACHJ9IR8LRE#/lesson-viewer)
 * [5.2 Potentiometer (Analog Input)
      i. Arduino er með 10 bita analog to digital converter (ADC). Hvernig virkar ADC og hvaða gildi er verið að vinna með?
      ii. Hvað gerist ef við tengjum digital skynjara við analog pinna?]
-* [Svar i: ADC virkar með því að hækka/lækka spennu í eftirfarandi pinna eftir hversu hátt/lágt er stillt]
-* [Svar ii: Við fáum tvö gildi, annaðhvort 5V eða 0V]
+* [Svar 5.2 i: ADC virkar með því að hækka/lækka spennu í eftirfarandi pinna eftir hversu hátt/lágt er stillt]
+* [Svar 5.2 ii: Við fáum tvö gildi, annaðhvort 5V eða 0V]
 * [5.3 Using the Serial Monitor
      i. Hvað þýðir 9600 baud í Serial.begin(9600) og hvað gerist ef þú breytir gildinu?]
-* [Svar i: 'Baud' stendur fyrir hraða í merkjasendingu, en þar sem þetta snýst um Arduino stendur það fyrir bita á sekúndu, þannig að 9600 baud í Serial.begin(9600) er 9600 bitar á sekúndu. Ef breytt verður magninu í Serial.begin breytist sama magnið af bitum á sekúndu.]
+* [Svar 5.3 i: 'Baud' stendur fyrir hraða í merkjasendingu, en þar sem þetta snýst um Arduino stendur það fyrir bita á sekúndu, þannig að 9600 baud í Serial.begin(9600) er 9600 bitar á sekúndu. Ef breytt verður magninu í Serial.begin breytist sama magnið af bitum á sekúndu.]
 * [5.4 Photorestistor (Analog Input) 
      i. Útskýrðu færibreyturnar og gildin í map fallinu. Afhverju þarf úttakið í analogWrite að vera á bilinu 0-255
 
 analogWrite(9, map(sensorValue, 0, 1023, 0, 255));]
-* [Svar i: Til þess stjórna magninu af bilinu sem fer í pinnann.]
+* [Svar 5.4 i: Til þess stjórna magninu af bilinu sem fer í pinnann.]
 
 * [5.5 Ultrasonic Distance Sensor Breyttu kóðanum þannig að hann vinnur eingöngu með sentimetra.
      i. Hvað gerir timeout í eftirfarandi falli? pulseIn(pin, value, timeout);](https://www.tinkercad.com/things/5USy33ZuozJ-ultrasonic-distance-sensor/editel?collectionid=OMOZACHJ9IR8LRE&lessonid=EAYGNT8JL6UYXE2&projectid=OMOZACHJ9IR8LRE#/lesson-viewer)
-* [svar i: 'Timeout' er valskipun sem keyrir púlsinn eftir innsettri míkrósekúndu og sjálfgefna skipunin er ein míkrósekúnd]
+* [svar 5.5 i: 'Timeout' er valskipun sem keyrir púlsinn eftir innsettri míkrósekúndu og sjálfgefna skipunin er ein míkrósekúnd]
 * [5.6 Project 5: Mood Cue (server motor) 
      i. Hvers vegna þarf að nota rafþéttir (e. capacitor) og hvað ber að varast við notkun þeirra?
      ii. Afhverju snýst servo motor venjulega aðeins í hálfhring (180 gráður) en ekki í heilan hring (360 gráður)?]
-* [Svar i]
-* [Svar ii]
+* [Svar 5.6 i]
+* [Svar 5.6 ii]
 * [5.7 Project 6: Light Theremin (hátalari og ljósviðnám)
      i. Hvað er verkhlutfall (e. duty cycle) og hvernig tengist það tíðni (e. frequency)?
      ii. Tíðni (e. frequnzy) er mæld í Hertz (Hz). Útskýrðu hvernig það er gert.]
-* [Svar i]
-* [Svar ii]
+* [Svar 5.7 i]
+* [Svar 5.7 ii]
