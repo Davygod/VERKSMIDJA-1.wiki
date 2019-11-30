@@ -8,6 +8,31 @@ Davygod
 * [Mynd1](https://github.com/Davygod/VERKSMIDJA-1/blob/master/20191115_110305.jpg)
 * [Mynd2](https://github.com/Davygod/VERKSMIDJA-1/blob/master/20191115_110326.jpg)
 # Verkefni 4 (5%)
+Gerðu eftirfarandi e. tutorials og svaraðu spurningunum.
+4.1 Vélbúnaður og blink: Ladyada´s lesson 0, 1 og 2
+https://learn.adafruit.com/series/ladyadas-learn-arduino
+
+4.2 LEDs (blink og brauðbretti)
+https://learn.adafruit.com/adafruit-arduino-lesson-2-leds/overview
+
+4.3 RGB LEDs
+https://learn.adafruit.com/adafruit-arduino-lesson-3-rgb-leds
+
+Skoðaðu einnig:
+
+TinkerCad Projects: Fading LED With Analog Output
+TinkerCad Projects: RGB LED Color Mixing
+Spurningar:
+Hvað er þetta á Arduino og hlutverk þess? ARduino Uno
+Að hvaða leyti er gagnapinni 13 sérstakur í Arduino Uno?
+Hver er munurinn á digtial og analog input pinnum?
+Hjá sumum digital pinnum er tilda merki (~) fyrir PWM. Hvað er e. Pulse Width Modulation (PWM) og fyrir hvað er það notað?
+Námsmat og skil
+Gefið er fullt fyrir rétt svör og lausnir, hálft ef ábótavant. Skilaðu á Innu vefslóð á GitHub Repository Wiki sem inniheldur:
+
+svör við spurningum
+tengla á myndbönd sem sýna Arduino, brauðbretti, íhluti og kóða í keyrslu í verkefnum 4.2 og 4.3
+tengla á kóðaskrárnar í e. repository.
 * [Myndband](https://photos.app.goo.gl/XcNrnsHSGganqoBB6)
 # Verkefni 5
 * [5.1 Pushbutton (Digital Input)
