@@ -23,7 +23,7 @@ Skoðaðu einnig:
 TinkerCad Projects: Fading LED With Analog Output
 TinkerCad Projects: RGB LED Color Mixing
 Spurningar:
-Hvað er þetta á Arduino og hlutverk þess? ARduino Uno
+Hvað er þetta á Arduino og hlutverk þess?(https://github.com/Davygod/VERKSMIDJA-1/blob/master/Arduino.png)
 Að hvaða leyti er gagnapinni 13 sérstakur í Arduino Uno?
 Hver er munurinn á digtial og analog input pinnum?
 Hjá sumum digital pinnum er tilda merki (~) fyrir PWM. Hvað er e. Pulse Width Modulation (PWM) og fyrir hvað er það notað?
