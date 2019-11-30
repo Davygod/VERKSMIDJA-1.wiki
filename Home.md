@@ -26,6 +26,7 @@ Spurningar:
 
 [1. Hvað er þetta á Arduino og hlutverk þess?](https://github.com/Davygod/VERKSMIDJA-1/blob/master/Arduino.png)
 
+
 [2. Að hvaða leyti er gagnapinni 13 sérstakur í Arduino Uno?]
 
 [3. Hver er munurinn á digtial og analog input pinnum?]
@@ -35,6 +36,10 @@ Námsmat og skil
 Gefið er fullt fyrir rétt svör og lausnir, hálft ef ábótavant. Skilaðu á Innu vefslóð á GitHub Repository Wiki sem inniheldur:
 
 svör við spurningum
+[Svar 1: Þetta er 5V aflgjafi og hann er skipulögð framleiðsla frá spennubúnaðinum um Arduino Uno. Þessi kraftur kemur annað hvort frá USB eða DC inntakstengi. Þetta er gefið í 5V spennubúnað um borð. Útgangurinn frá þrýstijafnaranum er tengdur við þennan pinna.]
+[Svar 2: Hann er notaður af optiboot hleðslutækinu.]
+[Svar 3: Munurinn er sá að digital pinninn er aðeins fær um að greina hvort það er spenna til staðar á pinna eða ekki, meðan output pinninn er tengdur við innri Analog to Digital Converter (ADC) og getur mælt raunverulega spennu á pinnanum.]
+[Svar 4: PWM merki er stafræna fermetrabylgja, þar sem tíðnin er stöðug, en það brot af þeim tíma sem merkið er á (vaktunarferlið eða duty cycle) er hægt að breyta á milli 0 og 100%.]
 tengla á myndbönd sem sýna Arduino, brauðbretti, íhluti og kóða í keyrslu í verkefnum 4.2 og 4.3
 tengla á kóðaskrárnar í e. repository.
 * [Myndband](https://photos.app.goo.gl/XcNrnsHSGganqoBB6)
