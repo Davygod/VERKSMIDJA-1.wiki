@@ -23,6 +23,7 @@ Skoðaðu einnig:
 TinkerCad Projects: Fading LED With Analog Output
 TinkerCad Projects: RGB LED Color Mixing
 Spurningar:
+
 [1. Hvað er þetta á Arduino og hlutverk þess?](https://github.com/Davygod/VERKSMIDJA-1/blob/master/Arduino.png)
 
 [2. Að hvaða leyti er gagnapinni 13 sérstakur í Arduino Uno?]
